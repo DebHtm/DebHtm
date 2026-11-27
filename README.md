@@ -53,13 +53,25 @@ I enjoy creating clean, reusable UI components, working with application state, 
 
 ## Featured Projects
 
-### 📱 Smartphone Catalog
+### 🛍️ Nice Gadgets — Online Electronics Store
 
-Full-featured e-commerce catalog for browsing smartphones, tablets and accessories.
+A responsive electronics storefront with product search, sorting, product variants, favorites, a shopping cart, light and dark themes, and a multilingual interface.
 
-**React · TypeScript · React Router · Context API · Custom Hooks · i18next · SCSS · Cypress**
+**Nice AI Preview** helps shoppers find products by model, storage, or budget. The chat interface and reply service are in place for a planned RAG backend integration.
 
-[Live Demo](https://debhtm.github.io/react_phone-catalog/) · [GitHub Repository](https://github.com/DebHtm/react_phone-catalog)
+**React · TypeScript · Vite · React Router · Context API · i18next · SCSS Modules**
+
+[Live Demo](https://debhtm.github.io/online-market/) · [GitHub Repository](https://github.com/DebHtm/online-market)
+
+---
+
+### 🅰️ Angular Notes & Movie Search
+
+An Angular learning project with two features. The notes interface lets users add notes through a validated form and open individual notes through routed detail pages. Movie search uses the OMDb API to search by title and display posters, release years, and API errors.
+
+**Angular 21 · TypeScript · Angular Router · Signals · RxJS · HttpClient · Template-driven Forms**
+
+[GitHub Repository](https://github.com/DebHtm/itproger)
 
 ---
 
@@ -68,14 +80,6 @@ Full-featured e-commerce catalog for browsing smartphones, tablets and accessori
 Browser implementation of the classic **2048** puzzle game built with vanilla JavaScript and object-oriented programming.
 
 **JavaScript · OOP · HTML5 · SCSS · Jest · Cypress**
-
----
-
-### 🚲 MyBIKE
-
-Responsive bike store landing page implemented from a Figma design with a focus on responsive layout and semantic markup.
-
-**HTML5 · SCSS · JavaScript · BEM**
 
 ---
 
