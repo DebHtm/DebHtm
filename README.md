@@ -53,6 +53,18 @@ I enjoy creating clean, reusable UI components, working with application state, 
 
 ## Featured Projects
 
+### ✉️ Mail Client — Full-Stack Webmail
+
+A webmail app where users can compose, reply to, and organize messages across folders and personal spaces. It supports drafts, scheduled delivery, file attachments, and an English and Ukrainian interface.
+
+The live demo includes two shared test accounts so visitors can try sending and receiving messages without registering.
+
+**Angular 21 · TypeScript · Signals · Reactive Forms · NestJS · Prisma · PostgreSQL**
+
+[Live Demo](https://mail-client-demo.onrender.com/) · [GitHub Repository](https://github.com/DebHtm/mail-client) · [Test Accounts](https://github.com/DebHtm/mail-client#try-it-in-two-minutes)
+
+---
+
 ### 🛍️ Nice Gadgets — Online Electronics Store
 
 A responsive electronics storefront with product search, sorting, product variants, favorites, a shopping cart, light and dark themes, and a multilingual interface.
@@ -72,14 +84,6 @@ An Angular learning project with two features. The notes interface lets users ad
 **Angular 21 · TypeScript · Angular Router · Signals · RxJS · HttpClient · Template-driven Forms**
 
 [GitHub Repository](https://github.com/DebHtm/itproger)
-
----
-
-### 🎮 2048 Web Game
-
-Browser implementation of the classic **2048** puzzle game built with vanilla JavaScript and object-oriented programming.
-
-**JavaScript · OOP · HTML5 · SCSS · Jest · Cypress**
 
 ---
 
